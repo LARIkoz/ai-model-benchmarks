@@ -1,5 +1,5 @@
 # AI Model Benchmarks 2026 — Full Data for AI Agents
-# Updated: 2026-12-04
+# Updated: 2026-12-05
 
 This file contains the complete routing table and model summary.
 For full JSON data, fetch these URLs directly:
@@ -71,7 +71,7 @@ For full JSON data, fetch these URLs directly:
 | Qwen3.5-35B | Alibaba | T2 | 262K | 81K | 0.14 | 1.0 | VTRS | Mid-tier reasoning |
 | Qwen3-Coder | Alibaba | T2 | 262K | 65K | 0.3 | 1.0 | TS | Coding |
 | Qwen3-Coder-Plus | Alibaba | T2 | 1M | 65K | 0.65 | 3.25 | TS | Long context code |
-| DeepSeek V3.2 | DeepSeek | T2 | 163K | 147K | 0.26 | 0.38 | TRS | Cheapest quality, hallucination resistance budget |
+| DeepSeek V3.2 | DeepSeek | T2 | 131K | 65K | 0.28 | 0.42 | TRS | Cheapest quality, hallucination resistance budget |
 | DeepSeek R1 | DeepSeek | T2 | 64K | 16K | 0.7 | 2.5 | TR | Deep reasoning, medical budget king |
 | DeepSeek V3.2 Speciale | DeepSeek | T2 | 163K | 163K | 0.287 | 0.431 | RS | Enhanced V3.2 |
 | Grok 4.1 Fast | xAI | T2 | 2M | 30K | 0.2 | 0.5 | VTRS | Consilium, 2M context, long context budget |
@@ -80,7 +80,7 @@ For full JSON data, fetch these URLs directly:
 | Gemini 3 Flash | Google | T2 | 1M | 65K | 0.5 | 3.0 | VTRS | Fast + cheap Gemini, simple scrapers |
 | Gemini 2.5 Flash | Google | T2 | 1M | 65K | 0.3 | 2.5 | VTRS | Budget Gemini, ultra-cheap cached |
 | Amazon Nova Pro | Amazon | T2 | 300K | 5K | 0.8 | 3.2 | VT | Vision, AWS ecosystem |
-| Amazon Nova 2 Lite | Amazon | T2 | 1M | 65K | 0.3 | 2.5 | VTR | Multimodal 1M context |
+| Amazon Nova 2 Lite | Amazon | T2 | 1M | 65K | 0.33 | 2.75 | VTR | Multimodal 1M context |
 | Inception Mercury 2 | Inception | T2 | 128K | 50K | 0.25 | 0.75 | TRS | Speed king 872 tok/s |
 | Inception Mercury Coder | Inception | T2 | 128K | 32K | 0.25 | 0.75 | TS | Fast code |
 | MiniMax M1 | MiniMax | T2 | 1M | 40K | 0.55 | 2.2 | TR | Long context 1M |
