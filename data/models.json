@@ -1674,8 +1674,8 @@
     "provider": "Alibaba",
     "tier": 2,
     "pricing": {
-      "input": 0.15,
-      "output": 1.0,
+      "input": 0.065,
+      "output": 0.75,
       "unit": "per_million_tokens",
       "source": "openrouter",
       "updated": "2026-12-16"
@@ -1703,7 +1703,7 @@
     ],
     "license": "proprietary",
     "openrouter_id": "qwen/qwen3.5-35b-a3b",
-    "max_output_tokens": 235929,
+    "max_output_tokens": 131072,
     "capabilities": {
       "vision": true,
       "audio_input": false,
